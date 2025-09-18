@@ -63,6 +63,8 @@ builder.Services.AddSwaggerGen(c =>
     c.AddSecurityRequirement(new OpenApiSecurityRequirement { { securityScheme, Array.Empty<string>() } });
 });
 
+builder.Services.AddScoped<TrabajoPractico.Repositories.ClubRepository>();
+
 var app = builder.Build();
 
 app.UseCors("AllowAll");
